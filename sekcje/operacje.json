@@ -2,14 +2,11 @@
   "kolejnosc": 1,
   "nazwa": "Wizja, operacje i Robolab",
   "typ": "podstawa",
-  "szef": "Grzegorz Piotrowski",
+  "szef": "Grzegorz Piotrowski, Michał Pogoda-Rosikoń",
   "rola": "Wizja i operacje",
   "zastepca": null,
   "opiekun_naukowy": null,
   "zespol": [],
-  "wspolpraca": [
-    "Michał Pogoda-Rosikoń"
-  ],
   "z_czym_przyjsc": "Trzeba coś załatwić albo nie masz pewności, do kogo iść ze sprawą organizacyjną.",
   "podzespoly": [
     {
