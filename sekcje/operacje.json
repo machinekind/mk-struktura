@@ -2,8 +2,8 @@
   "kolejnosc": 1,
   "nazwa": "Wizja, operacje i Robolab",
   "typ": "podstawa",
-  "szef": "Grzegorz Piotrowski, Michał Pogoda-Rosikoń",
-  "rola": "Wizja i operacje",
+  "szef": "Michał Pogoda-Rosikoń (CEO), Grzegorz Piotrowski (COO, CEO Robolab)",
+  "rola": "Prowadzą",
   "zastepca": null,
   "opiekun_naukowy": null,
   "zespol": [],
@@ -12,7 +12,7 @@
     {
       "nazwa": "Robolab",
       "szef": "Grzegorz Piotrowski",
-      "rola": null,
+      "rola": "CEO Robolab",
       "zastepca": null,
       "opiekun_naukowy": null,
       "doradcy": [
@@ -46,5 +46,5 @@
     "ogarnięcie operacji wokół Robolabu"
   ],
   "do_ustalenia": null,
-  "uzupelnione": "2026-12-20"
+  "uzupelnione": "2026-12-21"
 }
