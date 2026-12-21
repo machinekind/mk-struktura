@@ -69,7 +69,7 @@ const ludzie = o => {
   const kap = o.rola === 'kapitan', w = [
     [kap ? 'Kapitan' : o.rola || 'Prowadzi', o.szef || (o.zespol?.length && !o.do_ustalenia ? '' : 'do ustalenia')],
     [kap ? 'Wicekapitan' : 'Zastępca', o.zastepca], ['Opiekun naukowy', o.opiekun_naukowy],
-    ['Zespół', o.zespol?.join(', ')], ['Doradcy', o.doradcy?.join(', ')]];
+    ['Współpraca', o.wspolpraca?.join(', ')], ['Zespół', o.zespol?.join(', ')], ['Doradcy', o.doradcy?.join(', ')]];
   return `<dl class="ludzie">${w.filter(x => x[1]).map(([a, b]) => `<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('')}</dl>`;
 };
 const inicjatywa = i => `<li>${e(i.nazwa)}${i.status ? `<i>${e(i.status)}</i>` : ''}<span>${[i.prowadzi && `prowadzi ${e(i.prowadzi)}`, i.termin && `termin ${e(pl(i.termin))}`, i.nastepny_krok && `następny krok: ${e(i.nastepny_krok)}`].filter(Boolean).join(', ')}</span></li>`;
