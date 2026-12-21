@@ -7,10 +7,20 @@
   "zastepca": null,
   "opiekun_naukowy": null,
   "zespol": [],
-  "z_czym_przyjsc": "Social media i cały marketing.",
+  "z_czym_przyjsc": "Cała komunikacja zewnętrzna i wewnętrzna Machinekind: LinkedIn, Instagram, Facebook, X i newsletter. Z każdą sprawą dotyczącą wizerunku i komunikacji w social mediach.",
   "podzespoly": [],
-  "inicjatywy": [],
-  "czego_potrzebujemy": [],
+  "inicjatywy": [
+    {
+      "nazwa": "Rozkręcenie newslettera Machinekind",
+      "prowadzi": "Aleksandra Kaziniec",
+      "status": "w toku",
+      "nastepny_krok": null,
+      "termin": null
+    }
+  ],
+  "czego_potrzebujemy": [
+    "większy zespół do organizowania marketingu"
+  ],
   "do_ustalenia": null,
-  "uzupelnione": null
+  "uzupelnione": "2026-12-21"
 }
