@@ -1,0 +1,16 @@
+{
+  "kolejnosc": 12,
+  "nazwa": "Manipulacja (?)",
+  "typ": "projekt",
+  "szef": null,
+  "rola": "Szef projektu",
+  "zastepca": null,
+  "opiekun_naukowy": null,
+  "zespol": [],
+  "z_czym_przyjsc": "Do ustalenia.",
+  "podzespoly": [],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": "Kto prowadzi Manipulację i gdzie jest jej miejsce w strukturze?",
+  "uzupelnione": null
+}

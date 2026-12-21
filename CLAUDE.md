@@ -26,6 +26,7 @@ Repo trzyma aktualną strukturę Machinekind: kto za co odpowiada i jakie inicja
 | `zespol` | lista osób, imię i nazwisko |
 | `z_czym_przyjsc` | jedno lub dwa zdania: z jaką sprawą iść do tej sekcji |
 | `podzespoly` | mniejsze zespoły lub podprojekty; te same pola osób, `opis` i `status` |
+| `doradcy` | opcjonalnie, w podzespole lub sekcji: osoby, które doradzają, ale nie należą do zespołu |
 | `inicjatywy` | lista: `nazwa`, `prowadzi`, `status`, `nastepny_krok`, `termin` |
 | `czego_potrzebujemy` | lista krótkich haseł, np. osoba od elektroniki |
 | `do_ustalenia` | otwarte pytanie; ramka sekcji na mapie jest wtedy przerywana |

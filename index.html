@@ -22,7 +22,7 @@ p{margin:0 0 12px;max-width:68ch}a{color:inherit}a:focus-visible,button:focus-vi
 .grupa{background:var(--pole);padding:16px}.grupa h2{font-size:17px;margin:0 0 12px}
 .siatka{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
 .k{grid-column:span 3;display:flex;flex-direction:column;background:var(--pod);padding:12px 14px;text-decoration:none;font-size:14.5px;line-height:1.4;border:2px solid transparent}
-.k:hover{border-color:var(--czerwony)}.k.duzy{grid-column:span 4}.projekty .duzy{grid-column:span 6}.k.luka{border:2px dashed var(--alarm)}
+.k:hover{border-color:var(--czerwony)}.k.duzy{grid-column:span 4}.projekty .k{grid-column:span 6}.k.luka{border:2px dashed var(--alarm)}
 .k strong{font-size:16.5px;line-height:1.25;margin-bottom:3px}.k b{font-weight:600}.k span{display:block}
 .k .pod{display:flex;gap:8px;margin-top:auto;padding-top:10px}.k .p{flex:1;background:var(--pole);padding:9px 11px;font-size:14px}.k .p strong{font-size:14.5px;display:block}
 .brak,.todo{color:var(--alarm);font-weight:600}
@@ -33,8 +33,8 @@ article ul{list-style:none;margin:0 0 12px;padding:0}article li{padding:8px 0}ar
 .jak{background:var(--czerwony);color:#fff}.jak ol{padding-left:22px;max-width:1180px;margin-bottom:18px}.jak li{padding:4px 0}
 pre{white-space:pre-wrap;background:#16181c;color:#fff;font:15px/1.5 "DM Sans",system-ui,sans-serif;padding:16px;margin-block:0 14px}
 button{font:600 16px "DM Sans",system-ui,sans-serif;min-height:44px;padding:0 20px;border:0;background:#fff;color:#16181c;cursor:pointer}
-@media(max-width:760px){.k,.k.duzy{grid-column:span 6}.projekty .duzy{grid-column:span 12}.pas,article{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.k,.k.duzy,.projekty .duzy{grid-column:span 12}.mapa{padding-left:18px}.mapa>*:before{left:-14px;width:14px}.grupa{padding:12px}.k .pod{flex-wrap:wrap}.k .p{flex:1 1 100%}.tyt img{width:52px;height:52px}}
+@media(max-width:760px){.k,.k.duzy{grid-column:span 6}.pas,article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.k,.k.duzy,.projekty .k{grid-column:span 12}.mapa{padding-left:18px}.mapa>*:before{left:-14px;width:14px}.grupa{padding:12px}.k .pod{flex-wrap:wrap}.k .p{flex:1 1 100%}.tyt img{width:52px;height:52px}}
 </style></head><body><main>
 <section class="b"><div class="tyt"><img src="logo.png" alt="Logo Machinekind"><div><h1>Kto co robi w Machinekind</h1><p><span id="licznik">Wczytuję sekcje.</span> <a href="#jak">Jak uzupełnić swoją?</a></p></div></div><div class="mapa" id="mapa"></div></section>
 <section class="b" style="padding-top:0"><h2>Co się dzieje w sekcjach</h2><div id="sekcje"></div></section>
@@ -46,7 +46,7 @@ button{font:600 16px "DM Sans",system-ui,sans-serif;min-height:44px;padding:0 20
 <script>
 {
 // Nowa sekcja = nowy plik w sekcje/ i jego nazwa na tej liście.
-const PLIKI = ['operacje', 'software', 'mk-research', 'mk-students', 'design', 'marketing', 'wydarzenia', 'business-development', 'humanoid', 'wojtek', 'mk-resilience'];
+const PLIKI = ['operacje', 'software', 'mk-research', 'mk-students', 'design', 'marketing', 'wydarzenia', 'business-development', 'humanoid', 'wojtek', 'mk-resilience', 'manipulacja'];
 const $ = id => document.getElementById(id);
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const pl = d => String(d).split('-').reverse().join('.');
@@ -59,15 +59,16 @@ const osoby = o => {
     o.szef && `<b>${e(o.szef)}</b>${kap ? ', kapitan' : ''}`,
     o.zastepca && `${kap ? 'wicekapitan' : 'zastępca'}: ${e(o.zastepca)}`,
     o.opiekun_naukowy && `opiekun naukowy: ${e(o.opiekun_naukowy)}`,
+    o.doradcy?.length && `doradcy: ${o.doradcy.map(e).join(', ')}`,
     z.length && (o.szef ? 'zespół: ' : '') + z.map(e).join(', '),
   ].filter(Boolean).map(x => `<span>${x}</span>`).join('');
 };
 const kafel = s => `<a class="k ${s.podzespoly.length ? 'duzy' : ''} ${s.do_ustalenia ? 'luka' : ''}" href="#${s.id}"><strong>${e(s.nazwa)}</strong>${s.szef ? '' : '<span class="brak">szef do ustalenia</span>'}${osoby(s)}${s.podzespoly.length ? `<span class="pod">${s.podzespoly.map(p => `<span class="p"><strong>${e(p.nazwa)}</strong>${osoby(p)}</span>`).join('')}</span>` : ''}</a>`;
-const ktoUzupelnia = s => s.szef || [...s.zespol, ...s.podzespoly.map(p => p.szef)].filter(Boolean).join(' lub ');
-const inicjatywa = i => `<li><b>${e(i.nazwa)}</b> <i>${e(i.status)}</i><span>${[i.prowadzi && `prowadzi ${e(i.prowadzi)}`, i.termin && `termin ${e(pl(i.termin))}`, i.nastepny_krok && `następny krok: ${e(i.nastepny_krok)}`].filter(Boolean).join(', ')}</span></li>`;
+const ktoUzupelnia = s => s.szef || [...s.zespol, ...s.podzespoly.map(p => p.szef)].filter(Boolean).join(' lub ') || 'osoba do ustalenia';
+const inicjatywa = i => `<li><b>${e(i.nazwa)}</b> ${i.status ? `<i>${e(i.status)}</i>` : ''}<span>${[i.prowadzi && `prowadzi ${e(i.prowadzi)}`, i.termin && `termin ${e(pl(i.termin))}`, i.nastepny_krok && `następny krok: ${e(i.nastepny_krok)}`].filter(Boolean).join(', ')}</span></li>`;
 const sekcja = s => `<article id="${s.id}"><header><h3>${e(s.nazwa)}</h3><p class="os">${s.szef ? `<span>${e(s.rola)}</span>` : '<span class="brak">Szef do ustalenia</span>'}${osoby(s)}</p></header><div>
 <p><b>Z czym przyjść:</b> ${e(s.z_czym_przyjsc)}</p>
-${s.podzespoly.map(p => `<p><b>${e(p.nazwa)}</b>${p.status ? ` <i>${e(p.status)}</i>` : ''}<br>${e(p.opis)}</p>`).join('')}
+${s.podzespoly.map(p => `<p><b>${e(p.nazwa)}</b>${p.status ? ` <i>${e(p.status)}</i>` : ''}<span class="os">${osoby(p)}</span>${e(p.opis)}</p>`).join('')}
 ${s.inicjatywy.length ? `<ul>${s.inicjatywy.map(inicjatywa).join('')}</ul>` : ''}
 ${s.czego_potrzebujemy.length ? `<p><b>Czego potrzebujemy:</b> ${s.czego_potrzebujemy.map(e).join(', ')}</p>` : ''}
 ${s.do_ustalenia ? `<p class="brak">Do ustalenia: ${e(s.do_ustalenia)}</p>` : ''}

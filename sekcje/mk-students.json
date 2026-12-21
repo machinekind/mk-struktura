@@ -16,12 +16,22 @@
       "zastepca": "Paweł Litwin",
       "opiekun_naukowy": null,
       "zespol": [],
-      "opis": "Drużyna walk robotów.",
+      "opis": "Drużyna walk robotów. Szczegóły uzupełnia kapitan.",
       "status": null
     }
   ],
-  "inicjatywy": [],
-  "czego_potrzebujemy": [],
+  "inicjatywy": [
+    {
+      "nazwa": "Formalne założenie MK Students",
+      "prowadzi": "Grzegorz Piotrowski",
+      "status": "w toku",
+      "nastepny_krok": null,
+      "termin": null
+    }
+  ],
+  "czego_potrzebujemy": [
+    "czas na formalności"
+  ],
   "do_ustalenia": null,
-  "uzupelnione": null
+  "uzupelnione": "2026-12-20"
 }
