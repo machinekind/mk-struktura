@@ -1,0 +1,16 @@
+{
+  "kolejnosc": 6,
+  "nazwa": "Marketing",
+  "typ": "dzial",
+  "szef": "Aleksandra Kaziniec",
+  "rola": "Head of Marketing",
+  "zastepca": null,
+  "opiekun_naukowy": null,
+  "zespol": [],
+  "z_czym_przyjsc": "Social media i cały marketing.",
+  "podzespoly": [],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": null,
+  "uzupelnione": null
+}

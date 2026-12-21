@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><title>Kto co robi w Machinekind</title>
+<meta name="claude:search" content="Mapa organizacji Machinekind: zarząd, działy, projekty, ich szefowie i trwające inicjatywy. Pokazuje, do kogo iść z daną sprawą i które sekcje czekają na uzupełnienie. Klikalna mapa u góry, szczegóły sekcji niżej, czerwień, czerń i biel. Inne nazwy: struktura organizacyjna, org chart, kto za co odpowiada.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16181c);--ink:light-dark(#16181c,#f3f4f6);--ciche:light-dark(#5a5d64,#b4b7bd);--pole:light-dark(#f3f4f6,#22252b);--pod:light-dark(#fff,#2e3239);--linia:light-dark(#bdbfc4,#4a4d54);--czerwony:#bc3e3f;--alarm:light-dark(#9e3233,#f08a8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+.b{padding:clamp(28px,4vw,56px) max(5vw,16px)}.b>*{max-width:1180px;margin-inline:auto}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0;letter-spacing:-.02em}h2{font-size:26px;line-height:1.15;margin:0 0 20px}h3{font-size:21px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--czerwony);outline-offset:3px}
+.tyt{display:flex;gap:18px;align-items:center;margin-bottom:28px}.tyt img{width:64px;height:64px;flex:none;background:var(--czerwony)}.tyt p{margin:6px 0 0;color:var(--ciche)}
+.mapa{position:relative;padding-left:26px;display:grid;gap:18px}
+.mapa:before{content:"";position:absolute;left:4px;top:30px;bottom:60px;width:4px;background:var(--czerwony)}
+.mapa>*{position:relative}.mapa>*:before{content:"";position:absolute;left:-22px;top:28px;width:22px;height:4px;background:var(--czerwony)}
+.pas{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 24px;padding:18px 20px;text-decoration:none}
+.pas strong{font-size:19px;line-height:1.25}.pas small{display:block;font-size:15px;font-weight:400}
+.zarzad{background:light-dark(#16181c,#000);color:#fff}.glowny{background:var(--czerwony);color:#fff}
+.grupa{background:var(--pole);padding:16px}.grupa h2{font-size:17px;margin:0 0 12px}
+.siatka{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.k{grid-column:span 3;display:flex;flex-direction:column;background:var(--pod);padding:12px 14px;text-decoration:none;font-size:14.5px;line-height:1.4;border:2px solid transparent}
+.k:hover{border-color:var(--czerwony)}.k.duzy{grid-column:span 4}.projekty .duzy{grid-column:span 6}.k.luka{border:2px dashed var(--alarm)}
+.k strong{font-size:16.5px;line-height:1.25;margin-bottom:3px}.k b{font-weight:600}.k span{display:block}
+.k .pod{display:flex;gap:8px;margin-top:auto;padding-top:10px}.k .p{flex:1;background:var(--pole);padding:9px 11px;font-size:14px}.k .p strong{font-size:14.5px;display:block}
+.brak,.todo{color:var(--alarm);font-weight:600}
+article{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--linia)}article:target{border-top:4px solid var(--czerwony)}
+.os span{display:block}article b{font-weight:600}article p:last-child{margin:0}.maly{color:var(--ciche);font-size:14px}
+i{font-style:normal;font-size:13.5px;background:var(--pole);padding:2px 8px;margin-left:4px;white-space:nowrap}
+article ul{list-style:none;margin:0 0 12px;padding:0}article li{padding:8px 0}article li span{display:block;color:var(--ciche)}
+.jak{background:var(--czerwony);color:#fff}.jak ol{padding-left:22px;max-width:1180px;margin-bottom:18px}.jak li{padding:4px 0}
+pre{white-space:pre-wrap;background:#16181c;color:#fff;font:15px/1.5 "DM Sans",system-ui,sans-serif;padding:16px;margin-block:0 14px}
+button{font:600 16px "DM Sans",system-ui,sans-serif;min-height:44px;padding:0 20px;border:0;background:#fff;color:#16181c;cursor:pointer}
+@media(max-width:760px){.k,.k.duzy{grid-column:span 6}.projekty .duzy{grid-column:span 12}.pas,article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.k,.k.duzy,.projekty .duzy{grid-column:span 12}.mapa{padding-left:18px}.mapa>*:before{left:-14px;width:14px}.grupa{padding:12px}.k .pod{flex-wrap:wrap}.k .p{flex:1 1 100%}.tyt img{width:52px;height:52px}}
+</style></head><body><main>
+<section class="b"><div class="tyt"><img src="logo.png" alt="Logo Machinekind"><div><h1>Kto co robi w Machinekind</h1><p><span id="licznik">Wczytuję sekcje.</span> <a href="#jak">Jak uzupełnić swoją?</a></p></div></div><div class="mapa" id="mapa"></div></section>
+<section class="b" style="padding-top:0"><h2>Co się dzieje w sekcjach</h2><div id="sekcje"></div></section>
+<section class="b jak" id="jak"><h2>Jak uzupełnić swoją sekcję</h2>
+<ol><li>Otwórz Claude Code i wklej polecenie poniżej.</li><li>Odpowiedz na pytania. Claude zmieni tylko plik Twojej sekcji.</li><li>Zmiany trafią do repo <a href="https://github.com/machinekind/mk-struktura">machinekind/mk-struktura</a>, a strona odświeży się sama po chwili.</li></ol>
+<pre id="polecenie">Sklonuj repo machinekind/mk-struktura i przeczytaj CLAUDE.md. Potem zapytaj mnie po kolei o moją sekcję: czym się zajmuje, kto w niej jest, jakie inicjatywy teraz trwają i czego potrzebujemy. Zapisz odpowiedzi w pliku mojej sekcji, pokaż mi zmiany i po mojej zgodzie wypchnij je do repo.</pre>
+<div><button id="kopiuj" type="button">Kopiuj polecenie</button></div></section>
+</main>
+<script>
+{
+// Nowa sekcja = nowy plik w sekcje/ i jego nazwa na tej liście.
+const PLIKI = ['operacje', 'software', 'mk-research', 'mk-students', 'design', 'marketing', 'wydarzenia', 'business-development', 'humanoid', 'wojtek', 'mk-resilience'];
+const $ = id => document.getElementById(id);
+const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const pl = d => String(d).split('-').reverse().join('.');
+const json = async f => { const r = await fetch(f); if (!r.ok) throw Error(r.status); return r.json(); };
+
+// szef, zastępca, opiekun i zespół w kolejnych linijkach
+const osoby = o => {
+  const kap = o.rola === 'kapitan', z = o.zespol || [];
+  return [
+    o.szef && `<b>${e(o.szef)}</b>${kap ? ', kapitan' : ''}`,
+    o.zastepca && `${kap ? 'wicekapitan' : 'zastępca'}: ${e(o.zastepca)}`,
+    o.opiekun_naukowy && `opiekun naukowy: ${e(o.opiekun_naukowy)}`,
+    z.length && (o.szef ? 'zespół: ' : '') + z.map(e).join(', '),
+  ].filter(Boolean).map(x => `<span>${x}</span>`).join('');
+};
+const kafel = s => `<a class="k ${s.podzespoly.length ? 'duzy' : ''} ${s.do_ustalenia ? 'luka' : ''}" href="#${s.id}"><strong>${e(s.nazwa)}</strong>${s.szef ? '' : '<span class="brak">szef do ustalenia</span>'}${osoby(s)}${s.podzespoly.length ? `<span class="pod">${s.podzespoly.map(p => `<span class="p"><strong>${e(p.nazwa)}</strong>${osoby(p)}</span>`).join('')}</span>` : ''}</a>`;
+const ktoUzupelnia = s => s.szef || [...s.zespol, ...s.podzespoly.map(p => p.szef)].filter(Boolean).join(' lub ');
+const inicjatywa = i => `<li><b>${e(i.nazwa)}</b> <i>${e(i.status)}</i><span>${[i.prowadzi && `prowadzi ${e(i.prowadzi)}`, i.termin && `termin ${e(pl(i.termin))}`, i.nastepny_krok && `następny krok: ${e(i.nastepny_krok)}`].filter(Boolean).join(', ')}</span></li>`;
+const sekcja = s => `<article id="${s.id}"><header><h3>${e(s.nazwa)}</h3><p class="os">${s.szef ? `<span>${e(s.rola)}</span>` : '<span class="brak">Szef do ustalenia</span>'}${osoby(s)}</p></header><div>
+<p><b>Z czym przyjść:</b> ${e(s.z_czym_przyjsc)}</p>
+${s.podzespoly.map(p => `<p><b>${e(p.nazwa)}</b>${p.status ? ` <i>${e(p.status)}</i>` : ''}<br>${e(p.opis)}</p>`).join('')}
+${s.inicjatywy.length ? `<ul>${s.inicjatywy.map(inicjatywa).join('')}</ul>` : ''}
+${s.czego_potrzebujemy.length ? `<p><b>Czego potrzebujemy:</b> ${s.czego_potrzebujemy.map(e).join(', ')}</p>` : ''}
+${s.do_ustalenia ? `<p class="brak">Do ustalenia: ${e(s.do_ustalenia)}</p>` : ''}
+${s.uzupelnione ? `<p class="maly">Uzupełnione ${e(pl(s.uzupelnione))}</p>` : `<p class="todo">Czeka na uzupełnienie: ${e(ktoUzupelnia(s))}</p>`}</div></article>`;
+
+(async () => {
+  const wyniki = await Promise.allSettled([json('zarzad.json'), ...PLIKI.map(id => json(`sekcje/${id}.json`).then(s => ({ ...s, id })))]);
+  const [z, ...reszta] = wyniki;
+  const zle = PLIKI.filter((_, n) => reszta.at(n).status === 'rejected');
+  const s = reszta.filter(r => r.status === 'fulfilled').map(r => r.value);
+  const typ = t => s.filter(x => x.typ === t);
+  const zarzad = z.value || { opis: '', sklad: [] };
+  $('licznik').textContent = `Uzupełnione sekcje: ${s.filter(x => x.uzupelnione).length} z ${PLIKI.length}.` + (zle.length ? ` Nie wczytały się: ${zle.join(', ')}.` : '');
+  $('mapa').innerHTML = `<div class="pas zarzad"><strong>Zarząd<small>${e(zarzad.opis)}</small></strong><span>${zarzad.sklad.map(e).join(', ')}</span></div>`
+    + typ('podstawa').map(x => `<a class="pas glowny" href="#${x.id}"><strong>${e(x.nazwa)}<small>${e(x.szef)}</small></strong><span>${e(x.z_czym_przyjsc)}</span></a>`).join('')
+    + `<div class="grupa"><h2>Działy</h2><div class="siatka">${typ('dzial').map(kafel).join('')}</div></div>`
+    + `<div class="grupa projekty"><h2>Projekty</h2><div class="siatka">${typ('projekt').map(kafel).join('')}</div></div>`;
+  $('sekcje').innerHTML = s.map(sekcja).join('');
+  const cel = location.hash.slice(1); if (cel) $(cel)?.scrollIntoView();
+})();
+$('kopiuj').onclick = () => navigator.clipboard.writeText($('polecenie').textContent).then(() => $('kopiuj').textContent = 'Skopiowane', () => $('kopiuj').textContent = 'Zaznacz i skopiuj ręcznie');
+}
+</script></body></html>

@@ -1,0 +1,16 @@
+{
+  "kolejnosc": 10,
+  "nazwa": "Wojtek",
+  "typ": "projekt",
+  "szef": "Jakub Chmielewski",
+  "rola": "Szef projektu",
+  "zastepca": null,
+  "opiekun_naukowy": "prof. Jarosław Szrek",
+  "zespol": [],
+  "z_czym_przyjsc": "Wszystko o robocie Wojtek (W01-TEK).",
+  "podzespoly": [],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": null,
+  "uzupelnione": null
+}

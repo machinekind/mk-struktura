@@ -1,0 +1,16 @@
+{
+  "kolejnosc": 5,
+  "nazwa": "Design",
+  "typ": "dzial",
+  "szef": "Przemysław Nowak",
+  "rola": "Head of Design",
+  "zastepca": null,
+  "opiekun_naukowy": null,
+  "zespol": [],
+  "z_czym_przyjsc": "Grafiki, wygląd i wszystko, co artystyczne.",
+  "podzespoly": [],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": null,
+  "uzupelnione": null
+}

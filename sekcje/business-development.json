@@ -1,0 +1,16 @@
+{
+  "kolejnosc": 8,
+  "nazwa": "Business Development",
+  "typ": "dzial",
+  "szef": "Jakub Staudt",
+  "rola": "Head of Business Development",
+  "zastepca": null,
+  "opiekun_naukowy": null,
+  "zespol": [],
+  "z_czym_przyjsc": "Rozwój biznesu: firmy i partnerstwa.",
+  "podzespoly": [],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": null,
+  "uzupelnione": null
+}

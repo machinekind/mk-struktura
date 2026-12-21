@@ -1,0 +1,29 @@
+{
+  "kolejnosc": 3,
+  "nazwa": "MK Research",
+  "typ": "dzial",
+  "szef": null,
+  "rola": "Head of MK Research",
+  "zastepca": null,
+  "opiekun_naukowy": null,
+  "zespol": [
+    "Łukasz Janiec"
+  ],
+  "z_czym_przyjsc": "Badania i publikacje.",
+  "podzespoly": [
+    {
+      "nazwa": "MK Research AI",
+      "szef": "Oleksii Furman",
+      "rola": null,
+      "zastepca": null,
+      "opiekun_naukowy": "prof. Tomasz Kajdanowicz",
+      "zespol": [],
+      "opis": "Badania nad AI.",
+      "status": null
+    }
+  ],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": "Kto zostaje szefem całego MK Research?",
+  "uzupelnione": null
+}

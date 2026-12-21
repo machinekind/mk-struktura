@@ -1,0 +1,16 @@
+{
+  "kolejnosc": 7,
+  "nazwa": "Wydarzenia",
+  "typ": "dzial",
+  "szef": "Adrian Romański",
+  "rola": "Head of Wydarzenia",
+  "zastepca": null,
+  "opiekun_naukowy": null,
+  "zespol": [],
+  "z_czym_przyjsc": "Organizacja wydarzeń.",
+  "podzespoly": [],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": null,
+  "uzupelnione": null
+}

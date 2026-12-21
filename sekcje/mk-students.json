@@ -1,0 +1,27 @@
+{
+  "kolejnosc": 4,
+  "nazwa": "MK Students",
+  "typ": "dzial",
+  "szef": "Grzegorz Piotrowski",
+  "rola": "Szef (na razie)",
+  "zastepca": "Aleksandra Staudt",
+  "opiekun_naukowy": null,
+  "zespol": [],
+  "z_czym_przyjsc": "Sprawy studentów i dołączania do MK Students.",
+  "podzespoly": [
+    {
+      "nazwa": "Machinekind Fighters",
+      "szef": "Tymon Drop",
+      "rola": "kapitan",
+      "zastepca": "Paweł Litwin",
+      "opiekun_naukowy": null,
+      "zespol": [],
+      "opis": "Drużyna walk robotów.",
+      "status": null
+    }
+  ],
+  "inicjatywy": [],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": null,
+  "uzupelnione": null
+}

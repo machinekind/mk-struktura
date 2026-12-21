@@ -1,0 +1,24 @@
+{
+  "kolejnosc": 1,
+  "nazwa": "Wizja, operacje i Robolab",
+  "typ": "podstawa",
+  "szef": "Grzegorz Piotrowski",
+  "rola": "Wizja i operacje",
+  "zastepca": null,
+  "opiekun_naukowy": null,
+  "zespol": [],
+  "z_czym_przyjsc": "Trzeba coś załatwić albo nie masz pewności, do kogo iść ze sprawą organizacyjną.",
+  "podzespoly": [],
+  "inicjatywy": [
+    {
+      "nazwa": "Otwarcie Robolabu",
+      "prowadzi": "Grzegorz Piotrowski",
+      "status": "w toku",
+      "nastepny_krok": null,
+      "termin": "2027-02-18"
+    }
+  ],
+  "czego_potrzebujemy": [],
+  "do_ustalenia": null,
+  "uzupelnione": null
+}
